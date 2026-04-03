@@ -7,7 +7,7 @@ Process restart – Whitelisted processes are restarted automatically.
 Detailed logs – Timestamped logs keep track of all actions.
 ## Installation
 Download or clone this repository:
-git clone https://github.com/YourUsername/AntiMinerKiller.git
+git clone https://github.com/craxzyvcxz/AntiMinerKiller.git
 Make sure Python 3.10+ is installed.
 Run the script as Administrator for full functionality: (in order to run in admin make it into an exe first)
 python AntiMinerKiller.py 
