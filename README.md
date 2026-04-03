@@ -30,3 +30,7 @@ Edit whitelist.txt via GUI or manually to prevent false positives.
 
 This tool is open-source and designed for personal protection against hidden cryptocurrency miners.
 Use responsibly. The developer is not responsible for damage caused by misuse.
+
+## Credits
+
+this tool was made by craxyzyvcxz/terror don't skid or il find you
